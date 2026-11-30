@@ -232,7 +232,7 @@ footer .credit a{color:var(--teal);font-weight:700}
 
 /* pulsanti: contorno luminoso + respiro lento sui principali */
 @keyframes respiro-blu{0%,100%{box-shadow:0 0 0 1px rgba(232,191,142,.55),0 0 14px rgba(232,191,142,.28)}50%{box-shadow:0 0 0 4px rgba(232,191,142,.22),0 0 30px rgba(232,191,142,.55)}}
-@keyframes respiro-blu-notte{0%,100%{box-shadow:0 0 0 1px rgba(10,17,40,.35),0 0 12px rgba(255,122,192,.25)}50%{box-shadow:0 0 0 4px rgba(255,122,192,.28),0 0 28px rgba(255,122,192,.45)}}
+@keyframes respiro-blu-notte{0%,100%{box-shadow:0 0 0 1px rgba(10,17,40,.35),0 0 12px rgba(232,191,142,.25)}50%{box-shadow:0 0 0 4px rgba(232,191,142,.28),0 0 28px rgba(232,191,142,.45)}}
 @keyframes respiro-verde{0%,100%{box-shadow:0 0 0 0 rgba(37,211,102,.55),0 8px 20px rgba(0,0,0,.35)}50%{box-shadow:0 0 0 12px rgba(37,211,102,0),0 8px 20px rgba(0,0,0,.35)}}
 .btn{transition:background .2s,transform .2s,border-color .2s,color .2s,box-shadow .3s}
 .btn-primary{box-shadow:0 0 0 1px rgba(232,191,142,.55),0 0 14px rgba(232,191,142,.28)}
