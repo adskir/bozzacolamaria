@@ -4,7 +4,7 @@
 (function () {
   var CONFIG = {
     ga: 'G-DM3RP6BHDQ', // Google Analytics 4
-    clarity: ''   // Microsoft Clarity, es. 'abcd1234ef'
+    clarity: 'zufjt8m3pt' // Microsoft Clarity
   };
   var KEY = 'cc_v1', MAX_AGE = 1000 * 60 * 60 * 24 * 180; // nuova richiesta dopo 6 mesi
   var tools = [];
