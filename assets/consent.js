@@ -3,7 +3,7 @@
    Inserire qui gli ID quando disponibili: se vuoti, il banner non compare e nulla viene caricato. */
 (function () {
   var CONFIG = {
-    ga: '',       // Google Analytics 4, es. 'G-XXXXXXXXXX'
+    ga: 'G-DM3RP6BHDQ', // Google Analytics 4
     clarity: ''   // Microsoft Clarity, es. 'abcd1234ef'
   };
   var KEY = 'cc_v1', MAX_AGE = 1000 * 60 * 60 * 24 * 180; // nuova richiesta dopo 6 mesi
